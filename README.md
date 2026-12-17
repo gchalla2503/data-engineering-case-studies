@@ -8,7 +8,6 @@ Write-ups of real production work, sanitized for confidentiality. Employers are 
 | 2 | [A GenAI agent for SQL migration and incident triage](02-genai-migration-agent.md) | Banking | Claude Code agent, RAG with Bedrock + LangChain + OpenSearch/FAISS, LLM-generated data quality rules |
 | 3 | [From 24 hours to 1: streaming healthcare data into Snowflake](03-snowflake-cdc-latency.md) | Healthcare / pharmacy | Snowpipe, Streams, Tasks, MERGE-based CDC, latency 24h → 1h |
 
-Format: [TEMPLATE.md](TEMPLATE.md). Before publishing, run through [CONFIDENTIALITY_CHECKLIST.md](CONFIDENTIALITY_CHECKLIST.md).
 
 ## Related projects
 - [rx-lakehouse](https://github.com/gchalla2503/rx-lakehouse): Airflow → Snowflake → dbt medallion pipeline on public CMS/FDA data
